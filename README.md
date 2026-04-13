@@ -1,2 +1,0 @@
-# AuMiaus
-Desafio prático - EBAC
